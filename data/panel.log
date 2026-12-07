@@ -1,0 +1,204 @@
+2026-12-07 17:27:56,679 INFO collector: collector listening on 0.0.0.0:8080, c2=https://desktop-udekt1k.tail6ae1ed.ts.net, limit=45 MB
+2026-12-07 17:27:56,970 INFO collector: POST /health -> 200 remote=127.0.0.1 len=? 0.0s
+2026-12-07 17:27:56,971 INFO aiohttp.access: 127.0.0.1 [07/Dec/2026:17:27:56 +0300] "GET /health HTTP/1.1" 200 189 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; ru-RU) WindowsPowerShell/5.1.19041.6456"
+2026-12-07 17:27:57,229 INFO collector: POST /health -> 200 remote=100.127.53.36 len=? 0.0s
+2026-12-07 17:27:57,230 INFO aiohttp.access: 127.0.0.1 [07/Dec/2026:17:27:57 +0300] "GET /health HTTP/1.1" 200 189 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; ru-RU) WindowsPowerShell/5.1.19041.6456"
+2026-12-07 17:28:00,389 INFO aiogram.dispatcher: Start polling
+2026-12-07 17:28:00,841 INFO aiogram.dispatcher: Run polling for bot @stealcryptobuildbot id=9030450320 - 'Phi🎣'
+2026-12-07 17:28:07,832 INFO collector: POST /upload -> 200 remote=100.127.53.36 len=3147846 5.4s
+2026-12-07 17:28:07,834 INFO aiohttp.access: 127.0.0.1 [07/Dec/2026:17:28:02 +0300] "POST /upload HTTP/1.1" 200 171 "-" "Python-urllib/3.12"
+2026-12-07 17:29:07,358 INFO aiogram.event: Update id=550658961 is handled. Duration 1969 ms by bot id=9030450320
+2026-12-07 17:29:08,536 INFO aiogram.event: Update id=550658962 is handled. Duration 264 ms by bot id=9030450320
+2026-12-07 17:29:13,191 INFO aiogram.event: Update id=550658963 is handled. Duration 3297 ms by bot id=9030450320
+2026-12-07 17:29:29,761 INFO aiogram.event: Update id=550658964 is handled. Duration 514 ms by bot id=9030450320
+2026-12-07 17:29:31,564 INFO aiogram.event: Update id=550658965 is handled. Duration 547 ms by bot id=9030450320
+2026-12-07 17:29:34,018 INFO aiogram.event: Update id=550658966 is handled. Duration 780 ms by bot id=9030450320
+2026-12-07 17:29:56,791 INFO collector: POST /report -> 200 remote=86.107.179.26 len=137 0.7s
+2026-12-07 17:29:56,812 INFO aiohttp.access: 127.0.0.1 [07/Dec/2026:17:29:56 +0300] "POST /report HTTP/1.1" 200 171 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+2026-12-07 17:30:12,052 INFO aiogram.event: Update id=550658967 is handled. Duration 561 ms by bot id=9030450320
+2026-12-07 17:30:13,632 INFO aiogram.event: Update id=550658968 is handled. Duration 594 ms by bot id=9030450320
+2026-12-07 17:30:18,885 INFO aiogram.event: Update id=550658969 is handled. Duration 297 ms by bot id=9030450320
+2026-12-07 17:30:23,985 INFO aiogram.event: Update id=550658970 is handled. Duration 2780 ms by bot id=9030450320
+2026-12-07 17:30:52,383 INFO aiogram.event: Update id=550658971 is handled. Duration 561 ms by bot id=9030450320
+2026-12-07 17:31:08,702 INFO collector: POST /report -> 200 remote=86.107.179.26 len=130 0.4s
+2026-12-07 17:31:08,711 INFO aiohttp.access: 127.0.0.1 [07/Dec/2026:17:31:08 +0300] "POST /report HTTP/1.1" 200 171 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+2026-12-07 17:33:48,545 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by setWebhook request
+2026-12-07 17:33:48,550 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9030450320)
+2026-12-07 17:33:52,675 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2026-12-07 17:33:52,688 WARNING aiogram.dispatcher: Sleep for 1.252563 seconds and try again... (tryings = 1, bot id = 9030450320)
+2026-12-07 17:33:54,039 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2026-12-07 17:33:54,045 WARNING aiogram.dispatcher: Sleep for 1.743375 seconds and try again... (tryings = 2, bot id = 9030450320)
+2026-12-07 17:33:58,883 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2026-12-07 17:33:58,897 WARNING aiogram.dispatcher: Sleep for 2.129025 seconds and try again... (tryings = 3, bot id = 9030450320)
+2026-12-07 17:34:01,104 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2026-12-07 17:34:01,107 WARNING aiogram.dispatcher: Sleep for 2.749155 seconds and try again... (tryings = 4, bot id = 9030450320)
+2026-12-07 17:34:07,015 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2026-12-07 17:34:07,040 WARNING aiogram.dispatcher: Sleep for 3.726832 seconds and try again... (tryings = 5, bot id = 9030450320)
+2026-12-07 17:34:10,894 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2026-12-07 17:34:10,902 WARNING aiogram.dispatcher: Sleep for 4.729213 seconds and try again... (tryings = 6, bot id = 9030450320)
+2026-12-07 17:34:15,784 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2026-12-07 17:34:15,793 WARNING aiogram.dispatcher: Sleep for 4.969665 seconds and try again... (tryings = 7, bot id = 9030450320)
+2026-12-07 17:34:20,875 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2026-12-07 17:34:20,891 WARNING aiogram.dispatcher: Sleep for 4.948199 seconds and try again... (tryings = 8, bot id = 9030450320)
+2026-12-07 17:34:25,967 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2026-12-07 17:34:25,977 WARNING aiogram.dispatcher: Sleep for 5.116189 seconds and try again... (tryings = 9, bot id = 9030450320)
+2026-12-07 17:34:31,199 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2026-12-07 17:34:31,216 WARNING aiogram.dispatcher: Sleep for 5.017366 seconds and try again... (tryings = 10, bot id = 9030450320)
+2026-12-07 17:34:36,390 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2026-12-07 17:34:36,411 WARNING aiogram.dispatcher: Sleep for 4.993167 seconds and try again... (tryings = 11, bot id = 9030450320)
+2026-12-07 17:34:41,528 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2026-12-07 17:34:41,536 WARNING aiogram.dispatcher: Sleep for 5.228529 seconds and try again... (tryings = 12, bot id = 9030450320)
+2026-12-07 17:34:56,865 INFO aiogram.dispatcher: Connection established (tryings = 13, bot id = 9030450320)
+2026-12-07 17:35:37,350 INFO collector: POST /report -> 200 remote=100.127.53.36 len=141 1.8s
+2026-12-07 17:35:37,380 INFO aiohttp.access: 127.0.0.1 [07/Dec/2026:17:35:35 +0300] "POST /report HTTP/1.1" 200 171 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+2026-12-07 17:40:10,753 INFO collector: POST /upload -> 200 remote=100.127.53.36 len=88914018 73.0s
+2026-12-07 17:40:10,770 INFO aiohttp.access: 127.0.0.1 [07/Dec/2026:17:38:57 +0300] "POST /upload HTTP/1.1" 200 171 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+2026-12-07 17:40:42,295 INFO collector: POST /upload -> 200 remote=86.107.179.26 len=199119280 540.9s
+2026-12-07 17:40:42,403 INFO aiohttp.access: 127.0.0.1 [07/Dec/2026:17:31:41 +0300] "POST /upload HTTP/1.1" 200 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+2026-12-07 17:41:51,508 INFO collector: POST /upload -> 400 remote=86.107.179.26 len=198870087 674.1s
+2026-12-07 17:41:51,519 INFO aiohttp.access: 127.0.0.1 [07/Dec/2026:17:30:37 +0300] "POST /upload HTTP/1.1" 400 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+2026-12-07 17:43:23,561 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 17:43:23,573 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9030450320)
+2026-12-07 17:43:34,704 INFO aiogram.dispatcher: Connection established (tryings = 1, bot id = 9030450320)
+2026-12-07 17:43:47,891 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 17:43:47,892 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9030450320)
+2026-12-07 17:43:59,015 INFO aiogram.dispatcher: Connection established (tryings = 1, bot id = 9030450320)
+2026-12-07 17:44:32,239 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 17:44:32,249 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9030450320)
+2026-12-07 17:44:43,400 INFO aiogram.dispatcher: Connection established (tryings = 1, bot id = 9030450320)
+2026-12-07 17:45:51,638 INFO aiogram.event: Update id=550658972 is handled. Duration 625 ms by bot id=9030450320
+2026-12-07 17:46:01,776 INFO aiogram.event: Update id=550658973 is handled. Duration 452 ms by bot id=9030450320
+2026-12-07 17:48:11,131 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+2026-12-07 17:48:11,152 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9030450320)
+2026-12-07 17:48:33,728 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:48:33,737 WARNING aiogram.dispatcher: Sleep for 1.274787 seconds and try again... (tryings = 1, bot id = 9030450320)
+2026-12-07 17:48:46,555 INFO collector: POST /upload -> 400 remote=86.107.179.26 len=198870087 482.4s
+2026-12-07 17:48:46,561 INFO aiohttp.access: 127.0.0.1 [07/Dec/2026:17:40:44 +0300] "POST /upload HTTP/1.1" 400 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+2026-12-07 17:48:46,565 INFO collector: POST /upload -> 400 remote=103.126.50.74 len=199119280 540.0s
+2026-12-07 17:48:46,580 INFO aiohttp.access: 127.0.0.1 [07/Dec/2026:17:39:46 +0300] "POST /upload HTTP/1.1" 400 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+2026-12-07 17:48:56,553 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:48:56,573 WARNING aiogram.dispatcher: Sleep for 1.696537 seconds and try again... (tryings = 2, bot id = 9030450320)
+2026-12-07 17:49:19,747 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:49:19,749 WARNING aiogram.dispatcher: Sleep for 2.132778 seconds and try again... (tryings = 3, bot id = 9030450320)
+2026-12-07 17:49:43,320 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:49:43,322 WARNING aiogram.dispatcher: Sleep for 2.741949 seconds and try again... (tryings = 4, bot id = 9030450320)
+2026-12-07 17:50:07,502 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:50:07,518 WARNING aiogram.dispatcher: Sleep for 3.641367 seconds and try again... (tryings = 5, bot id = 9030450320)
+2026-12-07 17:50:32,590 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:50:32,595 WARNING aiogram.dispatcher: Sleep for 4.744709 seconds and try again... (tryings = 6, bot id = 9030450320)
+2026-12-07 17:50:58,601 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:50:58,619 WARNING aiogram.dispatcher: Sleep for 5.035579 seconds and try again... (tryings = 7, bot id = 9030450320)
+2026-12-07 17:51:25,002 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:51:25,022 WARNING aiogram.dispatcher: Sleep for 4.920619 seconds and try again... (tryings = 8, bot id = 9030450320)
+2026-12-07 17:51:51,310 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:51:51,335 WARNING aiogram.dispatcher: Sleep for 4.999834 seconds and try again... (tryings = 9, bot id = 9030450320)
+2026-12-07 17:52:17,551 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:52:17,569 WARNING aiogram.dispatcher: Sleep for 5.051809 seconds and try again... (tryings = 10, bot id = 9030450320)
+2026-12-07 17:52:44,092 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:52:44,096 WARNING aiogram.dispatcher: Sleep for 4.942659 seconds and try again... (tryings = 11, bot id = 9030450320)
+2026-12-07 17:53:10,453 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:53:10,482 WARNING aiogram.dispatcher: Sleep for 5.074410 seconds and try again... (tryings = 12, bot id = 9030450320)
+2026-12-07 17:53:37,113 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:53:37,114 WARNING aiogram.dispatcher: Sleep for 4.993809 seconds and try again... (tryings = 13, bot id = 9030450320)
+2026-12-07 17:54:03,424 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:54:03,433 WARNING aiogram.dispatcher: Sleep for 4.947897 seconds and try again... (tryings = 14, bot id = 9030450320)
+2026-12-07 17:54:29,719 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:54:29,742 WARNING aiogram.dispatcher: Sleep for 5.126025 seconds and try again... (tryings = 15, bot id = 9030450320)
+2026-12-07 17:54:56,377 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:54:56,384 WARNING aiogram.dispatcher: Sleep for 4.955148 seconds and try again... (tryings = 16, bot id = 9030450320)
+2026-12-07 17:55:11,547 INFO collector: POST /upload -> 400 remote=85.204.107.194 len=199119280 381.9s
+2026-12-07 17:55:11,550 INFO aiohttp.access: 127.0.0.1 [07/Dec/2026:17:48:49 +0300] "POST /upload HTTP/1.1" 400 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+2026-12-07 17:55:22,754 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:55:22,772 WARNING aiogram.dispatcher: Sleep for 4.886265 seconds and try again... (tryings = 17, bot id = 9030450320)
+2026-12-07 17:55:49,089 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:55:49,097 WARNING aiogram.dispatcher: Sleep for 5.142031 seconds and try again... (tryings = 18, bot id = 9030450320)
+2026-12-07 17:56:15,903 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:56:15,910 WARNING aiogram.dispatcher: Sleep for 4.955679 seconds and try again... (tryings = 19, bot id = 9030450320)
+2026-12-07 17:56:42,271 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:56:42,282 WARNING aiogram.dispatcher: Sleep for 5.015357 seconds and try again... (tryings = 20, bot id = 9030450320)
+2026-12-07 17:57:08,830 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:57:08,832 WARNING aiogram.dispatcher: Sleep for 5.129054 seconds and try again... (tryings = 21, bot id = 9030450320)
+2026-12-07 17:57:35,178 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:57:35,191 WARNING aiogram.dispatcher: Sleep for 4.911480 seconds and try again... (tryings = 22, bot id = 9030450320)
+2026-12-07 17:58:01,386 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:58:01,387 WARNING aiogram.dispatcher: Sleep for 5.023800 seconds and try again... (tryings = 23, bot id = 9030450320)
+2026-12-07 17:58:27,704 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:58:27,709 WARNING aiogram.dispatcher: Sleep for 5.001153 seconds and try again... (tryings = 24, bot id = 9030450320)
+2026-12-07 17:58:54,287 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:58:54,305 WARNING aiogram.dispatcher: Sleep for 4.903654 seconds and try again... (tryings = 25, bot id = 9030450320)
+2026-12-07 17:59:20,622 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:59:20,641 WARNING aiogram.dispatcher: Sleep for 4.982576 seconds and try again... (tryings = 26, bot id = 9030450320)
+2026-12-07 17:59:46,955 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 17:59:46,958 WARNING aiogram.dispatcher: Sleep for 5.018114 seconds and try again... (tryings = 27, bot id = 9030450320)
+2026-12-07 18:00:13,255 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:00:13,265 WARNING aiogram.dispatcher: Sleep for 4.901464 seconds and try again... (tryings = 28, bot id = 9030450320)
+2026-12-07 18:00:39,521 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:00:39,524 WARNING aiogram.dispatcher: Sleep for 4.965714 seconds and try again... (tryings = 29, bot id = 9030450320)
+2026-12-07 18:01:05,971 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:01:05,980 WARNING aiogram.dispatcher: Sleep for 5.007299 seconds and try again... (tryings = 30, bot id = 9030450320)
+2026-12-07 18:01:32,313 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:01:32,326 WARNING aiogram.dispatcher: Sleep for 4.967355 seconds and try again... (tryings = 31, bot id = 9030450320)
+2026-12-07 18:01:58,921 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:01:58,922 WARNING aiogram.dispatcher: Sleep for 4.930167 seconds and try again... (tryings = 32, bot id = 9030450320)
+2026-12-07 18:02:25,388 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:02:25,389 WARNING aiogram.dispatcher: Sleep for 5.004724 seconds and try again... (tryings = 33, bot id = 9030450320)
+2026-12-07 18:02:51,714 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:02:51,715 WARNING aiogram.dispatcher: Sleep for 5.065045 seconds and try again... (tryings = 34, bot id = 9030450320)
+2026-12-07 18:03:18,048 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:03:18,049 WARNING aiogram.dispatcher: Sleep for 5.260751 seconds and try again... (tryings = 35, bot id = 9030450320)
+2026-12-07 18:03:44,680 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:03:44,681 WARNING aiogram.dispatcher: Sleep for 4.976926 seconds and try again... (tryings = 36, bot id = 9030450320)
+2026-12-07 18:04:10,797 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:04:10,809 WARNING aiogram.dispatcher: Sleep for 5.019516 seconds and try again... (tryings = 37, bot id = 9030450320)
+2026-12-07 18:04:37,392 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:04:37,412 WARNING aiogram.dispatcher: Sleep for 4.887419 seconds and try again... (tryings = 38, bot id = 9030450320)
+2026-12-07 18:05:03,783 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:05:03,788 WARNING aiogram.dispatcher: Sleep for 5.034590 seconds and try again... (tryings = 39, bot id = 9030450320)
+2026-12-07 18:05:30,285 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:05:30,296 WARNING aiogram.dispatcher: Sleep for 4.974732 seconds and try again... (tryings = 40, bot id = 9030450320)
+2026-12-07 18:05:56,716 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:05:56,722 WARNING aiogram.dispatcher: Sleep for 5.056721 seconds and try again... (tryings = 41, bot id = 9030450320)
+2026-12-07 18:06:23,311 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:06:23,313 WARNING aiogram.dispatcher: Sleep for 5.007755 seconds and try again... (tryings = 42, bot id = 9030450320)
+2026-12-07 18:06:49,980 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:06:50,004 WARNING aiogram.dispatcher: Sleep for 5.057754 seconds and try again... (tryings = 43, bot id = 9030450320)
+2026-12-07 18:07:16,424 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:07:16,426 WARNING aiogram.dispatcher: Sleep for 5.182022 seconds and try again... (tryings = 44, bot id = 9030450320)
+2026-12-07 18:07:43,078 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:07:43,098 WARNING aiogram.dispatcher: Sleep for 4.976107 seconds and try again... (tryings = 45, bot id = 9030450320)
+2026-12-07 18:08:09,599 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:08:09,605 WARNING aiogram.dispatcher: Sleep for 5.027322 seconds and try again... (tryings = 46, bot id = 9030450320)
+2026-12-07 18:08:36,283 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:08:36,288 WARNING aiogram.dispatcher: Sleep for 4.927011 seconds and try again... (tryings = 47, bot id = 9030450320)
+2026-12-07 18:09:02,688 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:09:02,696 WARNING aiogram.dispatcher: Sleep for 5.162500 seconds and try again... (tryings = 48, bot id = 9030450320)
+2026-12-07 18:09:29,182 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:09:29,184 WARNING aiogram.dispatcher: Sleep for 4.809119 seconds and try again... (tryings = 49, bot id = 9030450320)
+2026-12-07 18:09:55,622 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:09:55,643 WARNING aiogram.dispatcher: Sleep for 5.024416 seconds and try again... (tryings = 50, bot id = 9030450320)
+2026-12-07 18:10:22,081 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:10:22,087 WARNING aiogram.dispatcher: Sleep for 5.071523 seconds and try again... (tryings = 51, bot id = 9030450320)
+2026-12-07 18:10:48,498 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:10:48,501 WARNING aiogram.dispatcher: Sleep for 5.021974 seconds and try again... (tryings = 52, bot id = 9030450320)
+2026-12-07 18:11:14,820 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:11:14,821 WARNING aiogram.dispatcher: Sleep for 5.153551 seconds and try again... (tryings = 53, bot id = 9030450320)
+2026-12-07 18:11:41,381 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:11:41,384 WARNING aiogram.dispatcher: Sleep for 5.180273 seconds and try again... (tryings = 54, bot id = 9030450320)
+2026-12-07 18:12:07,997 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:12:08,003 WARNING aiogram.dispatcher: Sleep for 5.130710 seconds and try again... (tryings = 55, bot id = 9030450320)
+2026-12-07 18:12:34,354 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:12:34,356 WARNING aiogram.dispatcher: Sleep for 5.002909 seconds and try again... (tryings = 56, bot id = 9030450320)
+2026-12-07 18:13:00,745 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:13:00,758 WARNING aiogram.dispatcher: Sleep for 4.978292 seconds and try again... (tryings = 57, bot id = 9030450320)
+2026-12-07 18:13:27,091 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:13:27,098 WARNING aiogram.dispatcher: Sleep for 5.048209 seconds and try again... (tryings = 58, bot id = 9030450320)
+2026-12-07 18:13:53,702 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-07 18:13:53,707 WARNING aiogram.dispatcher: Sleep for 4.907670 seconds and try again... (tryings = 59, bot id = 9030450320)
+2026-12-07 18:13:59,003 INFO aiogram.dispatcher: Connection established (tryings = 60, bot id = 9030450320)
+2026-12-07 18:13:59,933 INFO aiogram.event: Update id=550658974 is handled. Duration 921 ms by bot id=9030450320
+2026-12-07 18:13:59,966 INFO aiogram.event: Update id=550658978 is handled. Duration 952 ms by bot id=9030450320
+2026-12-07 18:13:59,995 INFO aiogram.event: Update id=550658975 is handled. Duration 984 ms by bot id=9030450320
+2026-12-07 18:14:00,009 INFO aiogram.event: Update id=550658976 is handled. Duration 1000 ms by bot id=9030450320
+2026-12-07 18:14:00,460 INFO aiogram.event: Update id=550658977 is handled. Duration 1452 ms by bot id=9030450320
+2026-12-07 18:14:08,330 INFO aiogram.event: Update id=550658979 is handled. Duration 561 ms by bot id=9030450320
+2026-12-07 18:14:12,364 INFO aiogram.event: Update id=550658980 is handled. Duration 719 ms by bot id=9030450320
